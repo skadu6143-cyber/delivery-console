@@ -1,6 +1,6 @@
 # Delivery Management Console
 
-Live link: ADD_AFTER_DEPLOY · API: ADD_AFTER_DEPLOY · Demo video: ADD_LINK
+Live link: https://delivery-console.vercel.app/ · Demo video: https://drive.google.com/file/d/1ePog0SlQH4yDIXoGiQUqDlHNhKYX8ws2/view?usp=sharing
 
 Stack: Express, PostgreSQL, React (Vite), react-leaflet, JWT, bcrypt. Live updates use polling.
 
@@ -43,3 +43,5 @@ Free Render services sleep when idle, so open the API once and wait before a dem
 
 ## Demo video checklist
 Create an order, accept it, watch auto assign. Accept more than 20 orders to show the 2-order limit (extras wait). Leave one order for 2 minutes. Follow a rider to delivery.
+## Demo Video
+Watch the full walkthrough (about 4 min): [Demo video](https://drive.google.com/file/d/1ePog0SlQH4yDIXoGiQUqDlHNhKYX8ws2/view?usp=sharing)
